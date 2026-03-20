@@ -18,7 +18,7 @@ export default function Home() {
         {/* Hero */}
         <section className="relative overflow-hidden py-24 px-6">
           <div
-            aria-hidden
+            aria-hidden="true"
             className="absolute inset-0 flex items-center justify-center pointer-events-none"
           >
             <div className="w-[600px] h-[600px] rounded-full bg-sky-900/20 blur-3xl" />

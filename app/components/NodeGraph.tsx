@@ -38,8 +38,8 @@ const edges: Edge[] = [
   { from: "ideas",    to: "info",     delay: 0.6 },
 ];
 
-function getNode(id: string): Node {
-  return nodes.find((n) => n.id === id)!;
+function getNode(id: string): Node | undefined {
+  return nodes.find((n) => n.id === id);
 }
 
 export default function NodeGraph() {
@@ -54,6 +54,7 @@ export default function NodeGraph() {
         {edges.map((edge, i) => {
           const a = getNode(edge.from);
           const b = getNode(edge.to);
+          if (!a || !b) return null;
           return (
             <line
               key={i}
